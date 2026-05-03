@@ -1,0 +1,105 @@
+{
+  "categories": [
+    {
+      "name": "Debug",
+      "prompts": [
+        "showtime",
+        "fix the failing tests",
+        "continue",
+        "undo the last change"
+      ]
+    },
+    {
+      "name": "Code",
+      "prompts": [
+        "add types and documentation",
+        "refactor this to be cleaner",
+        "add error handling",
+        "write unit tests for this"
+      ]
+    },
+    {
+      "name": "Edit",
+      "prompts": [
+        "delete all unused code",
+        "rename this function to be clearer",
+        "extract this into a separate function",
+        "simplify this logic"
+      ]
+    },
+    {
+      "name": "Git",
+      "prompts": [
+        "run the tests",
+        "show me the diff",
+        "looks good, commit this and push",
+        "create a PR for these changes"
+      ]
+    }
+  ],
+  "presetPrompts": [
+    "showtime",
+    "fix the failing tests",
+    "continue",
+    "undo the last change",
+    "add types and documentation",
+    "refactor this to be cleaner",
+    "add error handling",
+    "write unit tests for this",
+    "delete all unused code",
+    "rename this function to be clearer",
+    "extract this into a separate function",
+    "simplify this logic",
+    "run the tests",
+    "show me the diff",
+    "looks good, commit this and push",
+    "create a PR for these changes"
+  ],
+  "ltPrompts": {
+    "a": "showtime",
+    "b": "fix the failing tests",
+    "x": "continue",
+    "y": "undo the last change"
+  },
+  "rtPrompts": {
+    "a": "run the tests",
+    "b": "show me the diff",
+    "x": "looks good, commit this and push",
+    "y": "add types and documentation"
+  },
+  "buttonActions": {
+    "a": "Enter",
+    "b": "Ctrl+C",
+    "x": "Accept (y+Enter)",
+    "y": "Reject (n+Enter)",
+    "lb": "Combo",
+    "rb": "Escape",
+    "start": "Combo",
+    "select": "Combo",
+    "stickClick": "Voice Input",
+    "dpadUp": "Arrow Up (↑)",
+    "dpadDown": "Arrow Down (↓)",
+    "dpadLeft": "Arrow Left (←)",
+    "dpadRight": "Arrow Right (→)"
+  },
+  "guideKeyCombosMap": {
+    "start": [{"key": "G", "command": true, "control": false, "option": false, "shift": false}],
+    "select": [{"key": "T", "command": true, "control": false, "option": false, "shift": false}],
+    "lb": [{"key": "W", "command": true, "control": false, "option": false, "shift": false}]
+  },
+  "controllerStyle": "PS5",
+  "comboStyle": "Helldivers 2",
+  "combos": [
+    {"name": "Reinforce", "inputs": ["↑","↓","→","←","↑"], "prompt": "fix all the errors", "style": "Helldivers 2"},
+    {"name": "Air Strike", "inputs": ["←","↓","→","↑"], "prompt": "delete all unused code", "style": "Helldivers 2"},
+    {"name": "Shield", "inputs": ["↓","←","→","↑"], "prompt": "add error handling", "style": "Helldivers 2"},
+    {"name": "Resupply", "inputs": ["↑","→","↓","←"], "prompt": "install the latest dependencies", "style": "Helldivers 2"},
+    {"name": "SOS", "inputs": ["↓","↑","→"], "prompt": "write unit tests for this project", "style": "Helldivers 2"},
+    {"name": "SEAF Artillery", "inputs": ["→","←","→","←"], "prompt": "refactor this to be cleaner", "style": "Helldivers 2"},
+    {"name": "Hadouken", "inputs": ["↓","→","A"], "prompt": "run the tests", "style": "Fighting Game"},
+    {"name": "Shoryuken", "inputs": ["→","↓","→","A"], "prompt": "fix the bug", "style": "Fighting Game"},
+    {"name": "Tatsumaki", "inputs": ["↓","←","B"], "prompt": "show me the diff", "style": "Fighting Game"},
+    {"name": "Super Combo", "inputs": ["↓","→","↓","→","X"], "prompt": "looks good commit this and push", "style": "Fighting Game"},
+    {"name": "Ultra", "inputs": ["↓","→","↓","→","Y"], "prompt": "add documentation and types", "style": "Fighting Game"}
+  ]
+}
